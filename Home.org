@@ -1,0 +1,17 @@
+* Concept:
+
+There is a database up and running in the cloud that tracks the switch statuses, either on or off. The android app connects to that database and changes the states based on the user’s input in the android app. The arduino communicates with the cloud’s database to know if there is any change or not, if there is any changes it changes the relays accordingly, so does the connected load/device with that relay.
+
+Here, data is mainly received in json files, and arduino then processes it.
+
+** Things used:
+
+*** Hardware:
+Arduino Uno
+Arduino Ethernet Shield
+An array of relays
+Power-supply, in my case 5v adapter
+*** Software: 
+Just an android app, to communicate with the cloud, app’s source code is also available at guithub.
+*** Cloud: 
+I used Microsoft Azure in order to communicate with the app and arduino.
